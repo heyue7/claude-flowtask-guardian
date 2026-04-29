@@ -1,0 +1,13 @@
+{
+  "name": "flowtask-guardian",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that monitors FlowTask completion from Stop hooks.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

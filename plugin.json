@@ -1,0 +1,8 @@
+{
+  "name": "flowtask-guardian",
+  "description": "Claude Code plugin that monitors FlowTask completion from Stop hooks. Blocks main session Stop until FlowTask is completed, while allowing SubAgent stops and active SubAgent waiting states.",
+  "version": "0.1.0",
+  "author": { "name": "FlowTask Guardian" },
+  "license": "MIT",
+  "keywords": ["claude-code", "hook", "flowtask", "stop", "monitor", "plugin"]
+}

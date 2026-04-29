@@ -1,0 +1,17 @@
+{
+  "description": "FlowTask Stop monitor: block main session Stop until FlowTask is completed, while allowing SubAgent stops and active SubAgent waiting states.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/flowtask-stop-monitor.mjs\"",
+            "timeout": 30,
+            "statusMessage": "Checking FlowTask completion..."
+          }
+        ]
+      }
+    ]
+  }
+}
